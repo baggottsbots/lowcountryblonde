@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://baggottsbots.github.io/lowcountryblonde/contact/</loc>
+    <lastmod>2026-12-09T14:48:11.472Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://baggottsbots.github.io/lowcountryblonde/blog/my-first-photo-as-a-blogger/</loc>
     <lastmod>2026-12-09T14:48:00.949Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -18,11 +23,6 @@
   <url>
     <loc>https://baggottsbots.github.io/lowcountryblonde/</loc>
     <lastmod>2026-12-09T14:47:26.682Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://baggottsbots.github.io/lowcountryblonde/contact/</loc>
-    <lastmod>2026-12-09T14:47:16.995Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
