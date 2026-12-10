@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://lowcountryblonde.com/work-with-me/</loc>
+    <lastmod>2026-12-10T19:26:39.236Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://lowcountryblonde.com/blog/my-first-photo-as-a-blogger/</loc>
     <lastmod>2026-12-10T19:22:37.340Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -33,11 +38,6 @@
   <url>
     <loc>https://lowcountryblonde.com/about/</loc>
     <lastmod>2026-12-10T19:18:21.454Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/work-with-me/</loc>
-    <lastmod>2026-12-10T19:18:09.262Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
