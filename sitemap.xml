@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://lowcountryblonde.com/</loc>
+    <lastmod>2026-12-10T19:20:07.323Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://lowcountryblonde.com/hilton-head-influencer/</loc>
     <lastmod>2026-12-10T19:18:36.044Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://lowcountryblonde.com/contact/</loc>
     <lastmod>2026-12-10T17:14:43.754Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/</loc>
-    <lastmod>2026-12-10T17:14:43.632Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
