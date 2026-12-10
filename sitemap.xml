@@ -1,28 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://lowcountryblonde.com/</loc>
-    <lastmod>2026-12-10T14:59:24.140Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/contact/</loc>
-    <lastmod>2026-12-10T14:50:19.371Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/blog/reebok-makes-mom-life-easier/</loc>
-    <lastmod>2026-12-10T14:50:06.058Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/blog/my-first-photo-as-a-blogger/</loc>
-    <lastmod>2026-12-10T14:49:50.140Z</lastmod>
+    <loc>https://lowcountryblonde.com/work-with-me/</loc>
+    <lastmod>2026-12-10T19:18:09.262Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://lowcountryblonde.com/blog/</loc>
-    <lastmod>2026-12-10T14:49:37.864Z</lastmod>
+    <lastmod>2026-12-10T17:14:43.809Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://lowcountryblonde.com/contact/</loc>
+    <lastmod>2026-12-10T17:14:43.754Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://lowcountryblonde.com/</loc>
+    <lastmod>2026-12-10T17:14:43.632Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://lowcountryblonde.com/blog/reebok-makes-mom-life-easier/</loc>
+    <lastmod>2026-12-10T17:14:43.620Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://lowcountryblonde.com/blog/my-first-photo-as-a-blogger/</loc>
+    <lastmod>2026-12-10T17:14:43.598Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
 </urlset>
