@@ -2,12 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lowcountryblonde.com/blog/eat-shop-sleep/</loc>
-    <lastmod>2026-12-11T19:24:20.044Z</lastmod>
+    <lastmod>2026-12-11T19:27:26.946Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://lowcountryblonde.com/work-with-me/</loc>
+    <lastmod>2026-12-11T19:27:14.585Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://lowcountryblonde.com/blog/</loc>
-    <lastmod>2026-12-11T19:20:33.529Z</lastmod>
+    <lastmod>2026-12-11T19:25:58.722Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
@@ -23,11 +28,6 @@
   <url>
     <loc>https://lowcountryblonde.com/about/</loc>
     <lastmod>2026-12-10T19:35:12.415Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/work-with-me/</loc>
-    <lastmod>2026-12-10T19:34:59.724Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
