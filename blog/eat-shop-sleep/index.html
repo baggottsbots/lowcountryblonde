@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+
+
+<meta property="og:site_name" content="Lowcountry Blonde">
+<meta property="article:published_time" content="2026-12-11">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+
+<!-- SEO Meta Tags -->
+<title>Eat, Shop &amp; Unwind Local: My Lowcountry Favorites This Season | Lowcountry Blonde</title>
+<meta name="description" content="Hannah Baggott shares the Hilton Head, Okatie and Savannah restaurants, shops and spas she has featured lately, and how local businesses can partner with Lowcountry Blonde." />
+<meta property="og:title" content="Eat, Shop &amp; Unwind Local: My Lowcountry Favorites This Season" />
+<meta property="og:description" content="Donuts in Okatie, brunch in Savannah, a Hilton Head spa day and more. See how Lowcountry Blonde features local businesses." />
+<meta property="og:type" content="article" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Eat, Shop &amp; Unwind Local: My Lowcountry Favorites This Season" />
+<meta name="twitter:description" content="Donuts in Okatie, brunch in Savannah, a Hilton Head spa day and more. See how Lowcountry Blonde features local businesses." />
+<!-- End SEO Meta Tags -->
+<script data-lp-token-hydrate>
+(function(){try{
+  var slug="lp-b872a9f0-3fa5-43f5-99aa-16e2af29797b";
+  var SITEK="";
+  var SK='lp_access_'+slug;
+  var map={access_token:'lp_pw_',allowlist_access_token:'lp_al_',pin_access_token:'lp_pin_',paywall_access_token:'lp_paid_'};
+  function siteTok(){try{return SITEK?localStorage.getItem(SITEK):null;}catch(e){return null;}}
+  var u=new URL(location.href);var found=null;var changed=false;
+  var PINP=true;
+  if(!PINP){try{localStorage.removeItem('lp_pin_'+slug);if(SITEK)localStorage.removeItem(SITEK);}catch(e){}}
+  Object.keys(map).forEach(function(p){var v=u.searchParams.get(p);if(v){found=v;try{if(PINP||p!=='pin_access_token'){localStorage.setItem(map[p]+slug,v);if(SITEK&&p==='pin_access_token')localStorage.setItem(SITEK,v);}}catch(e){}if(p==='pin_access_token'){try{sessionStorage.setItem('lp_fresh_'+slug,'1');}catch(e){}}u.searchParams.delete(p);changed=true;}});
+  if(found){try{sessionStorage.setItem(SK,found);}catch(e){}}
+  else{try{if(!sessionStorage.getItem(SK)){var t=localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();if(t)sessionStorage.setItem(SK,t);}}catch(e){}}
+  if(changed){try{history.replaceState(null,'',u.toString());}catch(e){}}
+  function getTok(){try{return sessionStorage.getItem(SK)||localStorage.getItem('lp_pw_'+slug)||localStorage.getItem('lp_al_'+slug)||localStorage.getItem('lp_pin_'+slug)||localStorage.getItem('lp_paid_'+slug)||siteTok();}catch(e){return null;}}
+  function needsToken(url,method){if(!url)return false;var s=String(url);var m=(method||'GET').toUpperCase();var isSheetWrite=(m==='POST'||m==='PATCH'||m==='PUT'||m==='DELETE')&&/\/sheet-rows(\/|$|\?)/.test(s);var isSheetRead=/\/sheet-data(\/|$|\?)/.test(s);var isLlm=/\/api\/landing-pages\/public\/[^/]+\/(llm|llm-config)(\/|$|\?)/.test(s);return isSheetWrite||isSheetRead||isLlm;}
+  if(window.fetch){var _f=window.fetch;window.fetch=function(input,init){try{var url=typeof input==='string'?input:(input&&input.url)||'';var method=(init&&init.method)||(input&&input.method)||'GET';if(needsToken(url,method)){var tok=getTok();if(tok){init=init||{};var h=new Headers(init.headers||(typeof input!=='string'?input.headers:undefined)||{});if(!h.has('X-Landing-Page-Token'))h.set('X-Landing-Page-Token',tok);init.headers=h;}}}catch(e){}return _f.call(this,input,init);};}
+  if(window.XMLHttpRequest){var _o=XMLHttpRequest.prototype.open;var _s=XMLHttpRequest.prototype.send;XMLHttpRequest.prototype.open=function(m,u){this.__lpM=m;this.__lpU=u;return _o.apply(this,arguments);};XMLHttpRequest.prototype.send=function(){try{if(needsToken(this.__lpU,this.__lpM)){var tok=getTok();if(tok)this.setRequestHeader('X-Landing-Page-Token',tok);}}catch(e){}return _s.apply(this,arguments);};}
+}catch(e){}})();
+</script>
+
+<script data-field-replace>
+(function(){
+  var params=new URLSearchParams(window.location.search);
+  var fields={};
+  var paramMap={
+    'first_name':'firstName','last_name':'lastName','full_name':'fullName',
+    'email':'email','phone':'phone','company':'company',
+    'city':'city','state':'state','country':'country'
+  };
+  var skipTags={'SCRIPT':1,'STYLE':1,'NOSCRIPT':1,'TEXTAREA':1,'CODE':1,'PRE':1};
+  var hasUrlFields=false;
+  for(var p in paramMap){
+    var v=params.get(p);
+    if(v){fields[paramMap[p]]=v;hasUrlFields=true;}
+  }
+  var contactId=params.get('contact_id');
+  function esc(s){
+    if(!s)return s;
+    var d=document.createElement('div');
+    d.appendChild(document.createTextNode(s));
+    return d.innerHTML;
+  }
+  function doReplace(data){
+    var r={};
+    r['{{full_name}}']=esc(((data.firstName||'')+' '+(data.lastName||'')).trim()||((data.fullName||data.name)||''));
+    r['{{first_name}}']=esc(data.firstName||(data.name?data.name.split(' ')[0]:'')||'');
+    r['{{last_name}}']=esc(data.lastName||(data.name&&data.name.indexOf(' ')>-1?data.name.substring(data.name.indexOf(' ')+1):'')||'');
+    r['{{email}}']=esc(data.email||'');
+    r['{{phone}}']=esc(data.phone||'');
+    r['{{company}}']=esc(data.company||'');
+    r['{{city}}']=esc(data.city||'');
+    r['{{state}}']=esc(data.state||'');
+    r['{{country}}']=esc(data.country||'');
+    r['{{date}}']=new Date().toLocaleDateString();
+    r['{{time}}']=new Date().toLocaleTimeString();
+    r['{{location}}']=[data.city,data.state,data.country].filter(Boolean).join(', ');
+    r['{{tracking_id}}']=esc(data.trackingId||'');
+    r['{{lastClickedProduct}}']=esc(data.lastClickedProduct||'');
+    r['{{lastProductClickDate}}']=esc(data.lastProductClickDate||'');
+    r['{{lastClickedProductPrice}}']=esc(data.lastClickedProductPrice||'');
+    r['{{lastClickedProductURL}}']=esc(data.lastClickedProductURL||'');
+    r['{{productsClickedCount}}']=esc(data.productsClickedCount||'0');
+    r['{{ip_address}}']=esc(data.ipAddress||'');
+    r['{{ip}}']=esc(data.ipAddress||'');
+    if(data.customFields){
+      for(var k in data.customFields){
+        r['{{'+k+'}}']=esc(String(data.customFields[k]||''));
+      }
+    }
+    params.forEach(function(v,k){
+      if(!paramMap[k]&&k!=='contact_id'&&k!=='page_id'&&k.indexOf('utm_')!==0){
+        r['{{'+k+'}}']=esc(v);
+      }
+    });
+    var hasValues=false;
+    for(var key in r){if(r[key]){hasValues=true;break;}}
+    if(!hasValues)return;
+    var walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT,{
+      acceptNode:function(n){
+        var p=n.parentNode;
+        if(p&&skipTags[p.nodeName])return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+    var node;
+    while(node=walker.nextNode()){
+      var txt=node.nodeValue;
+      if(txt&&txt.indexOf('{{')>-1){
+        var changed=txt;
+        for(var ph in r){
+          if(r[ph]&&changed.indexOf(ph)>-1){
+            changed=changed.split(ph).join(r[ph]);
+          }
+        }
+        if(changed!==txt)node.nodeValue=changed;
+      }
+    }
+    var attrs=['value','placeholder','content','alt','title'];
+    attrs.forEach(function(attr){
+      var els=document.querySelectorAll('['+attr+'*="{{"]');
+      for(var i=0;i<els.length;i++){
+        var tag=els[i].tagName;
+        if(skipTags[tag])continue;
+        var val=els[i].getAttribute(attr);
+        if(val){
+          var nv=val;
+          for(var ph in r){
+            if(r[ph]&&nv.indexOf(ph)>-1){
+              nv=nv.split(ph).join(r[ph]);
+            }
+          }
+          if(nv!==val)els[i].setAttribute(attr,nv);
+        }
+      }
+    });
+  }
+  function run(){
+    if(contactId){
+      var xhr=new XMLHttpRequest();
+      xhr.open('GET','https://paymegpt.com/api/landing/context/'+encodeURIComponent(contactId)+'?page_id=10634');
+      xhr.onload=function(){
+        if(xhr.status===200){
+          try{
+            var resp=JSON.parse(xhr.responseText);
+            if(resp.success&&resp.contact){
+              var merged=resp.contact;
+              for(var k in fields){merged[k]=fields[k];}
+              doReplace(merged);
+              return;
+            }
+          }catch(e){}
+        }
+        if(hasUrlFields)doReplace(fields);
+      };
+      xhr.onerror=function(){if(hasUrlFields)doReplace(fields);};
+      xhr.send();
+    }else if(hasUrlFields){
+      doReplace(fields);
+    }
+  }
+  if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run);}
+  else{run();}
+})();
+</script>
+<script data-payment>
+(function(){
+  var slug='czehseAe';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realProcessPayment=function(a,b,c,d,e){
+    var amountCents,email,productName,productDescription,customerName,quantity;
+    if(a&&typeof a==='object'){
+      amountCents=a.amountCents;email=a.email;productName=a.productName;
+      productDescription=a.productDescription||'';customerName=a.name||'';quantity=a.quantity||1;
+    }else{
+      amountCents=typeof a==='number'?a:0;productName=typeof b==='string'?b:'';
+      productDescription=typeof c==='string'?c:'';email='';customerName='';quantity=1;
+    }
+    if(!email)email=findEmail();
+    if(!customerName)customerName=findName();
+    var phone=findPhone();
+    if(!productName){alert('Product name is required.');return Promise.reject('no_product_name');}
+    if(!amountCents||amountCents<100){alert('Amount must be at least $1.00');return Promise.reject('invalid_amount');}
+    if(!email){alert('Please enter your email address.');return Promise.reject('no_email');}
+    var successBase=window.location.href.split('?')[0];
+    var __pLoc=(document.documentElement.lang||navigator.language||'en');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/payment/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({email:email,name:customerName,phone:phone||'',amountCents:amountCents,productName:productName,productDescription:productDescription,quantity:quantity,locale:__pLoc,successUrl:successBase+'?payment=success&product='+encodeURIComponent(productName)+'&session_id={CHECKOUT_SESSION_ID}',cancelUrl:successBase+'?payment=cancelled'})
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process payment');throw new Error(d.error);}
+    });
+  };
+  Object.defineProperty(window,'__processPayment',{value:__realProcessPayment,writable:false,configurable:false});
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('payment')==='success'){
+      var sidP=urlParams.get('session_id');
+      if(sidP){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidP})}).catch(function(){});}catch(e){}}
+      var pName=urlParams.get('product')||'your item';
+      var overlay=document.createElement('div');overlay.id='payment-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||('Thank you for purchasing '+pName+'.');
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Payment Successful!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-pay-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var pBtn=document.getElementById('lp-pay-success-btn');
+      if(pBtn){pBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<script data-cart>
+(function(){
+  var slug='czehseAe';
+  var apiBase='https://paymegpt.com';
+  var successSubtext='';var successBtnLabel='Continue';var successBtnColor='#16a34a';var successRedirect='';
+  function findCartEmail(){
+    var ids=['email','emailAddress','buyer-email','buyerEmail','user-email','userEmail','checkout-email','customer-email','contact-email'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.includes('@'))return el.value.trim();}
+    var inputs=document.querySelectorAll('input[type="email"],input[name*="email"],input[placeholder*="email"],input[placeholder*="Email"]');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.includes('@'))return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartName(){
+    var ids=['name','fullName','full-name','buyer-name','buyerName','customer-name','userName','user-name'];
+    for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value)return el.value.trim();}
+    var inputs=document.querySelectorAll('input[name*="name"]:not([name*="email"]):not([type="email"]),input[placeholder*="name"]:not([placeholder*="email"]):not([type="email"]),input[placeholder*="Name"]:not([type="email"])');
+    for(var j=0;j<inputs.length;j++){if(inputs[j].value)return inputs[j].value.trim();}
+    return '';
+  }
+  function findCartPhone(){var ids=['phone','phoneNumber','phone-number','tel','telephone','mobile','mobileNumber','cell','contact-phone','buyer-phone'];for(var i=0;i<ids.length;i++){var el=document.getElementById(ids[i]);if(el&&el.value&&el.value.trim())return el.value.trim();}var inputs=document.querySelectorAll('input[type="tel"],input[name*="phone"],input[name*="tel"],input[name*="mobile"],input[placeholder*="phone"],input[placeholder*="Phone"]');for(var j=0;j<inputs.length;j++){if(inputs[j].value&&inputs[j].value.trim())return inputs[j].value.trim();}return '';}
+  var __realCart=function(arg){
+    var items, email='', customerName='', successUrl, cancelUrl, currency;
+    if(Array.isArray(arg)){items=arg;}
+    else if(arg&&typeof arg==='object'){
+      items=arg.items;email=arg.email||'';customerName=arg.name||arg.customerName||'';
+      successUrl=arg.successUrl;cancelUrl=arg.cancelUrl;currency=arg.currency;
+    }
+    if(!Array.isArray(items)||items.length===0){alert('No items in cart.');return Promise.reject('no_items');}
+    var cleanItems=[];var totalCents=0;
+    for(var i=0;i<items.length;i++){
+      var it=items[i];if(!it||typeof it!=='object'){alert('Invalid item at position '+i);return Promise.reject('bad_item');}
+      var nm=typeof it.name==='string'?it.name.trim():'';
+      if(!nm){alert('Item '+(i+1)+' is missing a name.');return Promise.reject('no_name');}
+      var amt=typeof it.amountCents==='number'?it.amountCents:(typeof it.amount==='number'?Math.round(it.amount*100):NaN);
+      if(!isFinite(amt)||amt<1){alert('Item "'+nm+'" needs a valid amount in cents.');return Promise.reject('bad_amount');}
+      var qty=(typeof it.quantity==='number'&&it.quantity>0)?Math.floor(it.quantity):1;
+      cleanItems.push({name:nm,description:it.description||'',amountCents:amt,quantity:qty});
+      totalCents+=amt*qty;
+    }
+    if(totalCents<50){alert('Cart total must be at least $0.50');return Promise.reject('total_too_low');}
+    if(!email)email=findCartEmail();
+    if(!customerName)customerName=findCartName();
+    var cartPhone=findCartPhone();
+    if(!email){var p=window.prompt('Enter your email for the receipt:','');if(p&&p.indexOf('@')>-1){email=p.trim();}else{alert('An email address is required to complete checkout.');return Promise.reject('no_email');}}
+    var successBase=window.location.href.split('?')[0];
+    var body={email:email,name:customerName,items:cleanItems,locale:(document.documentElement.lang||navigator.language||'en')};
+    if(currency)body.currency=currency;
+    if(cartPhone)body.phone=cartPhone;
+    body.successUrl=successUrl||(successBase+'?cart=success&email='+encodeURIComponent(email)+'&session_id={CHECKOUT_SESSION_ID}');
+    body.cancelUrl=cancelUrl||(successBase+'?cart=cancelled');
+    return fetch(apiBase+'/api/landing-pages/public/'+slug+'/cart/checkout',{
+      method:'POST',headers:{'Content-Type':'application/json'},
+      body:JSON.stringify(body)
+    }).then(function(r){return r.json();}).then(function(d){
+      if(d.checkoutUrl){window.location.href=d.checkoutUrl;}
+      else{alert(d.error||'Failed to process checkout');throw new Error(d.error);}
+    });
+  };
+  try{Object.defineProperty(window,'__processCart',{value:__realCart,writable:false,configurable:false});}catch(e){window.__processCart=__realCart;}
+  document.addEventListener('DOMContentLoaded',function(){
+    var urlParams=new URLSearchParams(window.location.search);
+    if(urlParams.get('cart')==='success'){
+      var sidC=urlParams.get('session_id');
+      if(sidC){try{fetch(apiBase+'/api/landing-pages/public/'+slug+'/checkout/confirm',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({sessionId:sidC})}).catch(function(){});}catch(e){}}
+      if(document.getElementById('payment-success-overlay')||document.getElementById('donation-success-overlay')||document.getElementById('cart-success-overlay'))return;
+      var overlay=document.createElement('div');overlay.id='cart-success-overlay';
+      overlay.style.cssText='position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);display:flex;align-items:center;justify-content:center;z-index:999999;font-family:system-ui,-apple-system,sans-serif;';
+      function esc(s){return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+      var subTxt=successSubtext||'Thank you for your order.';
+      overlay.innerHTML='<div style="background:white;border-radius:16px;padding:40px;max-width:420px;width:90%;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,0.15);"><div style="width:64px;height:64px;border-radius:50%;background:#dcfce7;background:color-mix(in srgb,'+successBtnColor+' 12%,white);margin:0 auto 20px;display:flex;align-items:center;justify-content:center;"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="'+successBtnColor+'" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div><h2 style="margin:0 0 12px;font-size:24px;font-weight:700;color:#111827;">Order Confirmed!</h2><p style="margin:0 0 24px;color:#6b7280;font-size:16px;">'+esc(subTxt)+'</p><button id="lp-cart-success-btn" style="padding:12px 32px;font-size:16px;font-weight:600;background:'+successBtnColor+';color:white;border:none;border-radius:8px;cursor:pointer;">'+esc(successBtnLabel)+'</button></div>';
+      document.body.appendChild(overlay);
+      var cBtn=document.getElementById('lp-cart-success-btn');
+      if(cBtn){cBtn.addEventListener('click',function(){if(successRedirect){window.location.href=successRedirect;}else{overlay.remove();window.history.replaceState({},'',window.location.pathname);}});}
+    }
+  });
+})();
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bar">Follow along on Instagram <a href="https://www.instagram.com/lowcountryblonde/" target="_blank" rel="noopener">@lowcountryblonde</a></div>
+
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false" id="menuBtn"><span></span><span></span><span></span></button>
+      <ul>
+        <li><a href="/#looks">Shop My Looks</a></li>
+        <li><a href="/about/">About</a></li>
+      </ul>
+      <a href="/" class="logo">Lowcountry Blonde</a>
+      <ul class="right">
+        <li><a href="/blog" class="on">Journal</a></li>
+        <li><a href="/work-with-me/">Work With Me</a></li>
+        <li><a href="/contact">Contact</a></li>
+        <li><a href="https://www.instagram.com/lowcountryblonde/" target="_blank" rel="noopener">Instagram</a></li>
+      </ul>
+      <span class="spacer"></span>
+    </div>
+    <nav class="mobile-menu" id="mobileMenu">
+      <a href="/">Home</a>
+      <a href="/#looks">Shop My Looks</a>
+      <a href="/about/">About</a>
+      <a href="/blog">Journal</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/contact">Contact</a>
+      <a href="https://www.instagram.com/lowcountryblonde/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<article>
+  <div class="post-head">
+    <div class="crumb"><a href="/blog">The Journal</a></div>
+    <div class="eyebrow">December 11, 2026</div>
+    <h1>Eat, Shop &amp; Unwind Local</h1>
+    <div class="sub">My Lowcountry favorites this season, from Okatie donuts to Savannah brunch</div>
+    <div class="tags"><span>Local Love</span><span>Hilton Head</span><span>Savannah</span><span>Food</span><span>Lifestyle</span></div>
+  </div>
+
+  <div class="stats">
+    <div><strong>19K+</strong><span>Instagram followers</span></div>
+    <div><strong>4 towns</strong><span>Hilton Head · Bluffton · Okatie · Savannah</span></div>
+    <div><strong>Real visits</strong><span>Filmed in person, on camera</span></div>
+  </div>
+
+  <div class="article">
+    <p class="lead">Hey, friends! Hannah here. If you follow along on Instagram, you know most of my weeks look the same: a little fashion, a lot of kid wrangling, a CrossFit class if I am lucky, and a never-ending list of local spots I cannot wait to show you. This season has been especially fun, so I pulled my favorite recent reels together in one place.</p>
+    <p>Every video below was filmed on location in the Lowcountry. Some are paid collaborations, some are places I simply fell in love with, and all of them are businesses that make this corner of South Carolina and Georgia feel like home. Press play, take notes, and then go support them!</p>
+  </div>
+
+  <div class="feats">
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/DgvDhiaSODI/embed/" title="Holiday donuts at Parlour Donuts in Okatie" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Sweet Treat</div>
+        <h3>Parlour Donuts</h3>
+        <span class="where">Okatie, SC</span>
+        <p>Holiday donut season has officially landed in Okatie. I tried the brand new festive flavors, including a Christmas Cake layered doughnut, an Eggnog Crème Brûlée, a Cinnamon Swirl and a Cotton Candy Orange, and I would happily order every single one again.</p>
+        <p>A box of these is the easiest way to be the favorite guest at any holiday get-together.</p>
+        <p class="note">Posted December 9</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/Df8ZPqcSP5_/embed/" title="Tree lighting ceremony at Tanger Outlets Hilton Head" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Holiday Kickoff</div>
+        <h3>Tanger Outlets Hilton Head</h3>
+        <span class="where">Hilton Head Island, SC</span>
+        <p>We kicked off the holiday season at the Tree Lighting Ceremony at <a class="ig" href="https://www.instagram.com/tangeroutletshiltonhead/" target="_blank" rel="noopener">@tangeroutletshiltonhead</a>. Twinkling lights, a festive crowd and plenty of our favorite stores made it the perfect night out for the whole family.</p>
+        <p>With Tanger Deal Days running, holiday shopping felt a lot more fun and a lot easier on the budget.</p>
+        <p class="note">Paid partnership &middot; Posted November 19</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/Df4zJTXyC7x/embed/" title="Sneak peek of the new Food Lion on Mathews Drive in Hilton Head" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Sneak Peek</div>
+        <h3>Food Lion on Mathews Drive</h3>
+        <span class="where">Hilton Head Island, SC</span>
+        <p>I got an early look at the new <a class="ig" href="https://www.instagram.com/foodlion/" target="_blank" rel="noopener">@foodlion</a> and it is officially joining my grocery rotation. Fresh sushi, a fruit island, a hot deli, hand-battered chicken and an eight-foot wing bar are just the start.</p>
+        <p>As a mom of two little ones, Food Lion To Go is a game changer for easy dinners and holiday hosting essentials.</p>
+        <p class="note">Sponsored &middot; Posted November 18</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/DeFUy4tJnmB/embed/" title="Wexford Pub in Savannah City Market" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Night Out</div>
+        <h3>Wexford Pub</h3>
+        <span class="where">City Market, Savannah, GA</span>
+        <p><a class="ig" href="https://www.instagram.com/wexfordpub/" target="_blank" rel="noopener">@wexfordpub</a> is Savannah&rsquo;s Irish pub, right in the heart of City Market, and the vibes are hard to beat. Cozy atmosphere, great food, frequent live music and a mix of indoor and outdoor seating.</p>
+        <p>Dinner, drinks with friends or an evening of live music, it belongs on your Savannah list.</p>
+        <p class="note">Posted October 4</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/DdE7tFSJSmW/embed/" title="Brunch at Ardsley Station in Savannah" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Brunch Date</div>
+        <h3>Ardsley Station</h3>
+        <span class="where">Savannah, GA</span>
+        <p>Come brunch with me at <a class="ig" href="https://www.instagram.com/ardsley_station/" target="_blank" rel="noopener">@ardsley_station</a>! There is a ton of indoor and outdoor seating, which makes it ideal for a girls&rsquo; brunch or a family outing.</p>
+        <p>The crab cake Benedict and truffle fries were wonderful, but the street corn dip stole the show. I could have made a meal out of it.</p>
+        <p class="note">Posted September 9</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/DdcNzfhJWlj/embed/" title="Lymphatic drainage massage at Moor Spa Hilton Head" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Self Care</div>
+        <h3>Moor Spa</h3>
+        <span class="where">Hilton Head Island, SC</span>
+        <p>A lymphatic drainage massage at <a class="ig" href="https://www.instagram.com/moorspahiltonhead/" target="_blank" rel="noopener">@moorspahiltonhead</a> left me feeling so much lighter. From the gentle brush strokes to the relaxing massage itself, it was the perfect way to unwind.</p>
+        <p>I am already counting down to my next appointment.</p>
+        <p class="note">Posted September 18</p>
+      </div>
+    </section>
+
+    <section class="feat">
+      <div class="vid"><iframe src="https://www.instagram.com/reel/DduBEfHp5Rl/embed/" title="WOGLO Sportswear, a Christian athletic apparel brand based in the Lowcountry" loading="lazy" scrolling="no" allowtransparency="true" allow="autoplay; encrypted-media; picture-in-picture"></iframe></div>
+      <div>
+        <div class="eyebrow">Made Here</div>
+        <h3>WOGLO Sportswear</h3>
+        <span class="where">The Lowcountry</span>
+        <p><a class="ig" href="https://www.instagram.com/woglosportswear/" target="_blank" rel="noopener">@woglosportswear</a> is a Christian athletic apparel company based right here in the Lowcountry. The name stands for &ldquo;Weight of Glory,&rdquo; and the mission is centered on glorifying God.</p>
+        <p>The material is some of the softest athletic wear I have ever put on, and I love supporting a local brand with a message I believe in.</p>
+        <p class="note">Posted September 25</p>
+      </div>
+    </section>
+
+  </div>
+
+  <div class="article">
+    <div class="pull">When you shop local, the whole Lowcountry wins.</div>
+  </div>
+
+  <section class="why">
+    <div class="why-in">
+      <span class="eyebrow">For Local Businesses</span>
+      <h2>Why Lowcountry businesses partner with me</h2>
+      <p class="intro">Restaurants, shops, spas and brands I have featured all share one thing: they are part of the community my followers actually live in.</p>
+      <div class="cols">
+        <div class="col">
+          <h3>A local audience</h3>
+          <p>My 19K+ followers are neighbors and visitors looking for what to do, eat and buy around Hilton Head, Bluffton, Okatie and Savannah.</p>
+        </div>
+        <div class="col">
+          <h3>Real, on-location video</h3>
+          <p>I visit in person, try the menu or the service, and show the experience honestly, whether it is a brunch table, a new grocery store or a tree lighting.</p>
+        </div>
+        <div class="col">
+          <h3>Family-friendly voice</h3>
+          <p>As a mom of two who loves fashion, food and fitness, I share places in a warm, relatable way that helps families and friends decide where to go next.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="eyebrow">Let&rsquo;s work together</div>
+    <h2>Want to be featured next?</h2>
+    <p>If you own or manage a Lowcountry restaurant, shop, venue or service and want to show it off to a local audience, I would love to hear from you.</p>
+    <div class="btns">
+      <a class="btn solid" href="/work-with-me/">Work With Me</a>
+      <a class="btn" href="/contact">Say Hello</a>
+    </div>
+  </section>
+
+  <div class="disclose">Some features above are paid partnerships and are labeled as such on Instagram. All opinions are my own.</div>
+
+  <div class="article" style="margin-top:50px">
+    <p class="hashtags">#Lowcountry #HiltonHead #Bluffton #Okatie #Savannah #ShopLocal #SupportLocal #LowcountryBlonde</p>
+    <div class="sign">xoxo,<br>Hannah</div>
+  </div>
+</article>
+
+<div class="next">
+  <div class="eyebrow">Keep reading</div>
+  <h2>More from the Journal</h2>
+  <a class="btn" href="/blog">Browse the Journal</a>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="logo">Lowcountry Blonde</div>
+    <p>Fashion and lifestyle by Hannah Baggott. Be bold. Be beautiful. Be you.</p>
+    <div class="fnav">
+      <a href="/">Home</a>
+      <a href="/#looks">Shop My Looks</a>
+      <a href="/blog">Journal</a>
+      <a href="/work-with-me/">Work With Me</a>
+      <a href="/hilton-head-influencer/">Hilton Head Influencer</a>
+      <a href="/contact">Contact</a>
+      <a href="https://www.instagram.com/lowcountryblonde/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+    <div class="copy">&copy; <span id="yr">2026</span> Lowcountry Blonde. All rights reserved.</div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if(/(^|\.)paymegpt\.com$/.test(location.hostname)){
+    var M={"/":"https://paymegpt.com/p/7JjVnGcM","/blog":"https://paymegpt.com/p/3xDWrRWtV","/blog/reebok-makes-mom-life-easier":"https://paymegpt.com/p/Ym8F6zh","/blog/my-first-photo-as-a-blogger":"https://paymegpt.com/p/PSgn9feiY","/contact":"https://paymegpt.com/p/CAaeeY7qpW","/about":"https://paymegpt.com/p/2ggL44U8k","/work-with-me":"https://paymegpt.com/p/hTYq3t9he","/hilton-head-influencer":"https://paymegpt.com/p/ESeXe9"};
+    document.querySelectorAll('a[href^="/"]').forEach(function(a){var h=a.getAttribute('href'),i=h.indexOf('#'),p=i<0?h:h.slice(0,i),x=i<0?'':h.slice(i);p=p.replace(/\/$/,'')||'/';if(M[p])a.setAttribute('href',M[p]+x)});
+  }
+  var b=document.getElementById('menuBtn'),m=document.getElementById('mobileMenu');
+  b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o)});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
+
+</body>
+</html>
