@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://lowcountryblonde.com/work-with-me/</loc>
+    <lastmod>2026-12-11T19:27:59.294Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://lowcountryblonde.com/blog/</loc>
     <lastmod>2026-12-11T19:27:44.162Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -8,11 +13,6 @@
   <url>
     <loc>https://lowcountryblonde.com/blog/eat-shop-sleep/</loc>
     <lastmod>2026-12-11T19:27:26.946Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/work-with-me/</loc>
-    <lastmod>2026-12-11T19:27:14.585Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
