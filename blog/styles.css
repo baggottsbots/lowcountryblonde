@@ -37,6 +37,13 @@ header{position:sticky;top:0;z-index:50;background:rgba(251,247,241,.92);backdro
 .feature p{color:var(--soft);font-size:1.05rem;margin-bottom:26px}
 .tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
 .tags span{font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;border:1px solid var(--line);padding:5px 12px}
+.ph.type{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:34px;background:var(--ink);color:var(--cream);transition:background .6s ease}
+.feature:hover .ph.type{background:#2a2420}
+.ph.type .k{font-size:.66rem;letter-spacing:.34em;text-transform:uppercase;color:var(--blush);margin-bottom:18px}
+.ph.type .big{font-family:'Bodoni Moda',serif;font-size:clamp(2rem,4.2vw,3.2rem);line-height:1.05}
+.ph.type .big em{font-style:italic;color:var(--blush)}
+.ph.type ul{list-style:none;margin-top:22px;font-size:.64rem;letter-spacing:.2em;text-transform:uppercase;opacity:.75;line-height:2.1}
+.new{display:inline-block;background:var(--clay);color:#fff;font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;padding:3px 9px;margin-left:10px;vertical-align:middle}
 .soon{background:var(--sand);text-align:center;padding:100px 0}
 .soon h2{font-family:'Bodoni Moda',serif;font-style:italic;font-size:clamp(1.9rem,4.4vw,3rem);margin:14px 0 18px}
 .soon p{color:var(--soft);max-width:520px;margin:0 auto 30px}
