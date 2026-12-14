@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://lowcountryblonde.com/contact/</loc>
+    <lastmod>2026-12-14T04:45:26.701Z</lastmod>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
     <loc>https://lowcountryblonde.com/blog/reebok-makes-mom-life-easier/</loc>
     <lastmod>2026-12-14T04:45:17.171Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -28,11 +33,6 @@
   <url>
     <loc>https://lowcountryblonde.com/</loc>
     <lastmod>2026-12-14T04:44:34.021Z</lastmod>
-    <changefreq>weekly</changefreq>
-  </url>
-  <url>
-    <loc>https://lowcountryblonde.com/contact/</loc>
-    <lastmod>2026-12-14T04:44:22.763Z</lastmod>
     <changefreq>weekly</changefreq>
   </url>
   <url>
